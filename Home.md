@@ -9,7 +9,8 @@
 - [요구사항 명세서](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## 2. Backend
-- [Swagger를 통한 API 단위 테스트](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-BE/wiki/Swagger-API-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+- [Swagger를 통한 API 단위 테스트](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/wiki/Swagger-API-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+
 ## 3. Frontend
 
 ## 4. Infra
