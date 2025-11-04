@@ -16,7 +16,9 @@
 ## 3. Frontend
 
 ## 4. Infra
+- [Git Branch 전략 및 컨벤션 가이드](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/wiki/Team-ESC-%E2%80%90-Git-Branch-%EC%A0%84%EB%9E%B5-%EB%B0%8F-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
+
 - [Jenkins CI/CD 파이프라인 구축하기](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-BE/wiki/Jenkins%EB%A5%BC-%ED%86%B5%ED%95%9C-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 
-- [Git Branch 전략 및 컨벤션 가이드](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-BE/wiki/Team-ESC-%E2%80%90-Git-Branch-%EC%A0%84%EB%9E%B5-%EB%B0%8F-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
+
 
