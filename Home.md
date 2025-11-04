@@ -3,7 +3,7 @@
 이 위키는 Team ESC의 프로젝트 문서를 정리해둔 공간입니다.
 
 ## 1. 프로젝트 기획
-- [프로젝트 기획서](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/wiki/Team-ESC-%E2%80%90-4WeekDays-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+- [4WeekDays 프로젝트 기획서](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/wiki/Team-ESC-%E2%80%90-4WeekDays-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ## 2. Backend
 - [Swagger를 통한 API 단위 테스트](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-BE/wiki/Swagger-API-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8)
