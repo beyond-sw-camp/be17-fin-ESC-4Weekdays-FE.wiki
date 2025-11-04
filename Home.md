@@ -7,6 +7,7 @@
 - [WBS](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/wiki/WBS)
 - [ERD](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/wiki/ERD)
 - [요구사항 명세서](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [화면 설계서 피그마 링크](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/wiki/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%84%9C-%ED%94%BC%EA%B7%B8%EB%A7%88-%EB%A7%81%ED%81%AC)
 
 ## 2. Backend
 - [Swagger를 통한 API 단위 테스트](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/wiki/Swagger-API-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8)
