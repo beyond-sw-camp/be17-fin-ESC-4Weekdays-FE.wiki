@@ -271,11 +271,11 @@ k8s/
 
 # 8. 결과
 ## 무중단 배포
-![alt](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/blob/dev/docs/CI_CD/%ED%94%84%EB%A1%A0%ED%8A%B8%20%EB%AC%B4%EC%A4%91%EB%8B%A8%20%EB%B0%B0%ED%8F%AC%202.gif)
-![alt](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/blob/dev/docs/CI_CD/%EB%B0%B1%20%EB%AC%B4%EC%A4%91%EB%8B%A8%20%EB%B0%B0%ED%8F%AC%202.gif)
+![프론트엔드 무중단 배포](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/blob/dev/docs/CI_CD/%ED%94%84%EB%A1%A0%ED%8A%B8%20%EB%AC%B4%EC%A4%91%EB%8B%A8%20%EB%B0%B0%ED%8F%AC%202.gif)
+![백엔드 무중단 배포](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/blob/dev/docs/CI_CD/%EB%B0%B1%20%EB%AC%B4%EC%A4%91%EB%8B%A8%20%EB%B0%B0%ED%8F%AC%202.gif)
 
 ## 배포 상태
-![alt](url)
+![서버 대시보드](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/blob/dev/docs/CI_CD/%EB%B0%B0%ED%8F%AC%20%EC%83%81%ED%83%9C.png)
 
 ## Github Repository
 - [**Backend Repository**](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-BE)
