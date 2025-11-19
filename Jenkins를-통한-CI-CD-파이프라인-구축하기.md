@@ -13,7 +13,7 @@
 ---
 
 # 1. 개요
-
+![CI_CD 아키텍처](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/blob/dev/docs/CI_CD/fourweek_days%20CI_CD%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98.png)
 ## 목표
 실무 환경과 동일한 완전 자동화된 배포 파이프라인을 목표로 시작되었습니다. 
 
